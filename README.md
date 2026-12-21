@@ -23,6 +23,8 @@ These projects use clearly labelled fictional organisations and data to show met
 | [IT Support Troubleshooting Toolkit](https://github.com/favour-atselefun/it-support-troubleshooting-toolkit) | Ticket triage, Windows troubleshooting, escalation | Checklists, templates, sample tickets, diagnostic script |
 | [Python & SQL Security Data Lab](https://github.com/favour-atselefun/python-sql-security-data-lab) | Incident analytics: trends, repeat assets, escalation compliance | Dataset (CSV), Python analysis, SQL queries, findings |
 | [Mock IT Audit Report](https://github.com/favour-atselefun/mock-it-audit-report) | Full mock audit: scope, criteria, findings, action plan | Audit report, findings register, management action plan |
+| [SOC Log Analyser](https://github.com/favour-atselefun/soc-log-analyser) | Python auth-log triage: brute force, password spray, off-hours admin | Analyser script, sample logs (CSV), tests |
+| [Phishing Email Analyser](https://github.com/favour-atselefun/phishing-email-analyser) | SPF/DKIM/DMARC, sender mismatch, lookalike domains, risk score | Analyser script, fictional .eml samples, tests |
 | [Portfolio Website](https://github.com/favour-atselefun/favour-atselefun.github.io) | Accessible single-file site, no external assets | [Live site](https://favour-atselefun.github.io/), index.html |
 
 ## Skills
